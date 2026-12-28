@@ -1,12 +1,22 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+# Един сайт в GitBook с два езика: български (bg) и английски (en).
+# Не променяйте стойностите на "key": GitBook ще замени пространствата с нови.
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
   title: CS104 Програмиране
   structure:
     - type: space
       key: cs104
-      title: CS104 Програмиране
-      path: cs104
+      title: Български
+      path: bg
       default: true
       content:
-        directory: ./
+        directory: ./bg
         language: bg
+    - type: space
+      key: cs104-en
+      title: English
+      path: en
+      content:
+        directory: ./en
+        language: en
