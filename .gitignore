@@ -1,0 +1,29 @@
+# Решения и ключове, които не се публикуват
+/classroom50/
+
+# Документи и файлове, които не се публикуват
+/matherials/
+
+# Временни файлове на Office
+~$*
+
+# Компилирани файлове на C++
+*.exe
+*.o
+*.obj
+*.out
+*.pdb
+*.ilk
+
+# Visual Studio и Visual Studio Code
+.vs/
+.vscode/
+*.user
+[Dd]ebug/
+[Rr]elease/
+x64/
+
+# Операционна система
+.DS_Store
+Thumbs.db
+desktop.ini

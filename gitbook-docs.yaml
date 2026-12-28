@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: CS104 Програмиране
+  structure:
+    - type: space
+      key: cs104
+      title: CS104 Програмиране
+      path: cs104
+      default: true
+      content:
+        directory: ./
+        language: bg
